@@ -1,26 +1,3 @@
-+----------------------------------+
-|                                  |
-|              VZVWX               |
-|                                  |
-|       theta = {0,90,0,180}       |
-|             X = 4!               |
-|                                  |
-|              [004]               |
-|                                  |
-+----------------------------------+
-
-  The form changes.
-  The essence remains.
-
-  \//\/\
-
-  VZVWX :: 004
-
-  Understand the fundamentals.
-  Question the abstractions.
-  Eliminate the unnecessary.
-
-  EOF_
 
         ██████╗  ██████╗ ██╗  ██╗
        ██╔═████╗██╔═████╗██║  ██║
