@@ -20,4 +20,4 @@
 
        ─────────────────────────────
 
-           Complexity through simplicity.
+       Complexity through simplicity
